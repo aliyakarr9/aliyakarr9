@@ -60,7 +60,7 @@ The other projects will get the same treatment.
 <tr>
 <td width="50%" valign="top">
 
-**[⏱ TDAPP](https://github.com/aliyakarr9/FocusFlowPro)** · Desktop / Web<br>
+**[⏱ TDAPP](https://github.com/aliyakarr9/tdapp)** · Desktop / Web<br>
 <b>Problem:</b> tasks, Pomodoro, habits and a class schedule usually live in four different apps.<br>
 <b>What I built:</b> one place for all four, plus an AI assistant that can edit your data.<br>
 <b>Decision:</b> the assistant only acts through validated actions, and every change it makes can be undone with one click.
@@ -69,7 +69,7 @@ The other projects will get the same treatment.
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/aliyakarr9/FocusFlowPro/main/Screenshots/bugun.jpg" width="320" alt="TDAPP today view">
+<img src="https://raw.githubusercontent.com/aliyakarr9/tdapp/main/Screenshots/bugun.jpg" width="320" alt="TDAPP today view">
 
 </td>
 </tr>
